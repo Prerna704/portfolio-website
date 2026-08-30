@@ -223,6 +223,36 @@ document.addEventListener('DOMContentLoaded', function () {
             github: 'https://github.com/Prerna704/Maven_Project-Calculator-.git',
             demo: 'https://github.com/Prerna704/Maven_Project-Calculator-.git',
             image: 'https://th.bing.com/th/id/OIP.uzkzjuU2ooMx4if5-BbmAwHaHa?w=184&h=184&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3'
+        },
+        {
+            id: 11,
+            title: 'Perfume Chatbot',
+            description: 'AI-powered perfume recommendation chatbot for product discovery and customer queries.',
+            tags: ['React.js', 'Node.js', 'Express.js', 'AI', 'Chatbot'],
+            category: 'fullstack',
+            github: 'https://github.com/Prerna704/perfume-chatbot.git',
+            demo: 'https://github.com/Prerna704/perfume-chatbot.git',
+            image: 'https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+            id: 12,
+            title: 'Outadtravel Project',
+            description: 'Travel booking and destination website focused on user-friendly trip browsing and reservations.',
+            tags: ['React.js', 'Node.js', 'Express.js', 'Travel', 'Tailwind'],
+            category: 'fullstack',
+            github: 'https://github.com/Prerna704/Outadtravel-Project.git',
+            demo: 'https://outadtravel-project-client.vercel.app/',
+            image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+            id: 13,
+            title: 'Chit-Chat',
+            description: 'Real-time messaging application for smooth conversations, user connections, and instant chat.',
+            tags: ['React.js', 'Node.js', 'Socket.IO', 'MongoDB', 'Chat'],
+            category: 'fullstack',
+            github: 'https://github.com/Prerna704/Chit-Chat.git',
+            demo: 'https://github.com/Prerna704/Chit-Chat.git',
+            image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80'
         }
     ];
 
